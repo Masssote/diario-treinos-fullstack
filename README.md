@@ -13,10 +13,8 @@ Trabalho final de Frameworks Web II, UNILAVRAS, 2026.
 
 ## Links
 
-- Vídeo de demonstração: [inserir link do Drive ou YouTube]
-- Frontend publicado: [inserir link]
-- Backend publicado: [inserir link]
-- Swagger UI publicado: [inserir link]/swagger-ui/index.html
+- Vídeo de demonstração: (https://drive.google.com/file/d/1i-vHhP1MlOgZ9QMiYvuBZyb1bUlItGvT/view?usp=sharing)
+- Swagger UI publicado: localhost:8080/swagger-ui/index.html
 
 ## Funcionalidades
 
