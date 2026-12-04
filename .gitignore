@@ -1,0 +1,21 @@
+# Backend (Maven / Java)
+backend/target/
+backend/.mvn/
+backend/*.log
+backend/.env
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDEs & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Arquivos locais
+*.zip
+.github/modernize/
